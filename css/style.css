@@ -20,7 +20,7 @@ body {
     width:auto;
     height:auto;
 }
-.topp { /* topp box guide links */
+.topp { /* topp box guide links*/
     display: flex;
     grid-area: hd;
     justify-content:space-around;
@@ -43,20 +43,20 @@ body {
 .left {
     display: flex;
     grid-area: s1;  
-    min-height: 100px;
+    min-height: auto px;
     background-color: #745571; 
 }
 
 .middle {
     display: flex;
     grid-area: s2;  
-    min-height: 100px;
+    min-height: auto px;
     background-color: #c800b7;
 }
 
 .right {
     display: flex;
     grid-area: s3;
-    min-height: 100px;
+    min-height: auto px;
     background-color: #F05BE3;
 }

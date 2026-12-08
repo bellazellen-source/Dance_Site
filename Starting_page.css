@@ -1,84 +1,148 @@
 * {
-    box-sizing: border-box;
-    padding: 0px;
-    margin: 0;
-  }
-
-#container {
-   display: grid;
-    row-gap:10px;
-   grid-template-areas: 
-       'hd hd hd hd'
-       'sec sec sec sec'
-       'se se se se'
-       ' s1 s2 s3'
-       'ft ft ft ft';
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 
 body {
-   background-color:#F0DDCB ;
+  background-color: #F0DDCB;
+  overflow-x: hidden;
 }
-.img {
-    display:flex;
-    margin:50px;
-    width:auto;
-    height:auto;
+
+#container {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  row-gap: 10px;
+  grid-template-areas:
+    "hd   hd   hd   hd"
+    "sec  sec  sec1 sec1"
+    "se   se   se   se"
+    "s1   s2   s3   s3"
+    "ft   ft   ft   ft";
 }
 
 .uppbar {
-    width: auto;
-    background-color: #141414;
-    padding: 18px 40px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #333;
-  }
-  
-  .uppbar a {
-    color: white;
-    text-decoration: none;
-    margin-left: 20px;
-  }
-  
-  .uppbar a:hover {
-    color: #e040fb;
-  }
+  grid-area: hd;
+  width: 100%;
+  background-color: #141414;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-  .name {
-    color: aliceblue;
-  }
-  
+.uppbar a {
+  color: aliceblue;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.uppbar a:hover {
+  color: #e040fb;
+}
+
+.name {
+  color: aliceblue;
+}
+
 .first {
-    display: flex;
-    grid-area: sec;
-    height:450px;
-    background-color:#EF5C8B;
+  grid-area: sec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 420px;
+  min-width: 0;
+  padding: 24px;
+  background-color: #EF5C8B;
 }
+
+.first img,
+.img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  max-height: 360px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.text {
+  grid-area: sec1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-width: 0;
+  gap: 12px;
+  padding: 32px;
+  background-color: #EF5C8B;
+  color: #ffffff;
+}
+
 .below {
-    display: flex;
-    grid-area: se;
-    justify-content:space-around;
-    height:200px;
-    background-color:#F0C1EC;
+  grid-area: se;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 200px;
+  background-color: #F0C1EC;
 }
+
+.left,
+.middle,
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+  height: 150px;
+  padding: 12px;
+}
+
+.left img,
+.middle img,
+.right img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  border-radius: 6px;
+}
+
 .left {
-    display: flex;
-    grid-area: s1;  
-    min-height: 100px;
-    background-color: #745571; 
+  grid-area: s1;
+  background-color: #745571;
+  margin-left: 20px;
+  margin-right: 10px;
 }
 
 .middle {
-    display: flex;
-    grid-area: s2;  
-    min-height: 100px;
-    background-color: #c800b7;
+  grid-area: s2;
+  background-color: #c800b7;
+  margin-left: 10px;
+  margin-right: 10px;
 }
 
 .right {
-    display: flex;
-    grid-area: s3;
-    min-height: 100px;
-    background-color: #F05BE3;
+  grid-area: s3;
+  background-color: #F05BE3;
+  margin-left: 10px;
+  margin-right: 20px;
+}
+
+.streetdance
+.contemporary
+.hiphop {
+
+}
+
+footer {
+  grid-area: ft;
+  background-color: #141414;
+  color: #ffffff;
+  padding: 24px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
